@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Security Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">Cyber<span>Sec</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Home Section ===== -->
+  <section id="home" class="section home">
+    <h1>Welcome to My Cyber Security Portfolio</h1>
+    <p>Protecting data, securing networks, and defending against cyber threats.</p>
+    <button class="btn" onclick="scrollToSection('about')">Explore More</button>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate Cyber Security specialist with experience in ethical hacking, 
+      network defense, and data protection.
+    </p>
+  </section>
+
+  <!-- ===== Services Section ===== -->
+  <section id="services" class="section services">
+    <h2>My Services</h2>
+    <ul>
+      <li>🔐 Penetration Testing</li>
+      <li>🛡️ Network Security</li>
+      <li>📊 Security Audits</li>
+      <li>⚡ Threat Analysis</li>
+    </ul>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="section projects">
+    <h2>My Projects</h2>
+    <p>Coming soon... Showcasing my cyber security tools and case studies.</p>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="responseMsg"></p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Cyber Security Portfolio | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
